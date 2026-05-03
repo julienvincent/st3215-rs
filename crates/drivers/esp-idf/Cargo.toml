@@ -1,0 +1,9 @@
+[package]
+name = "st3215-rs-idf"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+esp-idf-hal = { version = "0.46.1", default-features = false }
+st3215-rs = { path = "../../st3215/" }
