@@ -98,7 +98,7 @@ impl ServoController {
   }
 
   pub fn write_register(&self, id: u8, addr: u8, data: &[u8]) -> Result<()> {
-    let mut params = vec![0u8; data.len()];
+    let mut params = vec![0u8; data.len() + 1];
     params[0] = addr;
     params[1..].copy_from_slice(data);
     self.send_only(id, Instruction::Write, &params)
